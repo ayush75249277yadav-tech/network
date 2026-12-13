@@ -94,6 +94,13 @@ public class MainActivity extends Activity {
         layout.addView(signalText);
         layout.addView(statusText);
         layout.addView(networkText);
+        TextView devText = new TextView(this);
+devText.setText("Developed by Ayush Yadav Nagra");
+devText.setTextSize(16);
+devText.setTextColor(Color.DKGRAY);
+devText.setPadding(0, 40, 0, 0);
+layout.addView(devText);
+        
 
         setContentView(layout);
 
