@@ -6,7 +6,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="Network Signal Finder"
+        android:label="Network Signal Finder by Ayush Yadav Nagra"
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:supportsRtl="true">
 
