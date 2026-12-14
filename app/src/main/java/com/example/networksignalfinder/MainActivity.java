@@ -1,4 +1,3 @@
-
 package com.example.networksignalfinder;
 
 import android.Manifest;
